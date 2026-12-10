@@ -1,0 +1,205 @@
+/* Hero section matching index.html background image and styling */
+.hero {
+    background: linear-gradient(rgba(11, 37, 69, 0.85), rgba(11, 37, 69, 0.9)), 
+                url("../images/hero-campus-pantry.jpg") no-repeat center center/cover;
+    color: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-family: 'Manrope', sans-serif;
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.hero p {
+    color: #e2e8f0;
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Signup Section Layout */
+.signup-section {
+    padding: 60px 0;
+    background-color: #f8fafc;
+}
+
+.signup-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .signup-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Form Styles */
+.signup-form-card {
+    padding: 40px;
+}
+
+.signup-form-card h2 {
+    font-family: 'Manrope', sans-serif;
+    color: #0b2545;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+.form-section-heading {
+    font-family: 'Manrope', sans-serif;
+    color: #0b2545;
+    font-size: 1.2rem;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 5px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 600px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+}
+
+.form-input, .form-select, .form-textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    color: #2d3748;
+    background-color: #fff;
+    transition: border-color 0.2s ease;
+}
+
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+    outline: none;
+    border-color: #0b2545;
+    box-shadow: 0 0 0 3px rgba(11, 37, 69, 0.1);
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.checkbox-group {
+    margin-bottom: 12px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+    color: #4a5568;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #0b2545;
+    cursor: pointer;
+}
+
+.submit-btn {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    padding: 14px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Sidebar Styles */
+.signup-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidebar-card {
+    padding: 25px;
+}
+
+.sidebar-card h3 {
+    font-family: 'Manrope', sans-serif;
+    color: #0b2545;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.sidebar-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-list li {
+    padding: 8px 0;
+    color: #4a5568;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.sidebar-list li:last-child {
+    border-bottom: none;
+}
+
+.signup-stat {
+    margin-bottom: 15px;
+}
+
+.signup-stat:last-child {
+    margin-bottom: 0;
+}
+
+.signup-stat-number {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #0b2545;
+    font-family: 'Manrope', sans-serif;
+}
+
+.success-message {
+    display: none;
+}
+
+
+
+
+input:invalid,
+select:invalid,
+textarea:invalid {
+    border: 3px solid red !important;
+}

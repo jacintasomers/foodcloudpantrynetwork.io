@@ -1,0 +1,158 @@
+/* Hero Section Matching Site Theme */
+.hero {
+    background: linear-gradient(rgba(11, 37, 69, 0.85), rgba(11, 37, 69, 0.9)), 
+                url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    color: #ffffff;
+    padding: 90px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-family: 'Manrope', sans-serif;
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.hero p {
+    color: #e2e8f0;
+    font-size: 1.15rem;
+    max-width: 750px;
+    margin: 0 auto 30px auto;
+    line-height: 1.6;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Scaling Grid Layout */
+.scaling-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 1024px) {
+    .scaling-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .scaling-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.scale-card {
+    background: #ffffff;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.scale-level {
+    display: inline-block;
+    background-color: #e2e8f0;
+    color: #0b2545;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    font-family: 'Manrope', sans-serif;
+    text-transform: uppercase;
+    width: fit-content;
+}
+
+.scale-card h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 1.3rem;
+    color: #0b2545;
+    margin-bottom: 10px;
+}
+
+.scale-card p {
+    font-size: 0.9rem;
+    color: #4a5568;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.featured-scale {
+    background-color: #0b2545;
+    color: #ffffff;
+}
+
+.featured-scale h3,
+.featured-scale p {
+    color: #ffffff;
+}
+
+.featured-scale .scale-level {
+    background-color: #ffffff;
+    color: #0b2545;
+}
+
+/* Timeline Grid Layout */
+.timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    .timeline-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.timeline-card {
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 12px;
+    position: relative;
+    border: 1px solid #e2e8f0;
+}
+
+.time-badge {
+    position: absolute;
+    top: -15px;
+    left: 25px;
+    background-color: #319795;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-family: 'Manrope', sans-serif;
+}
+
+.timeline-card h3 {
+    font-family: 'Manrope', sans-serif;
+    color: #0b2545;
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    margin-top: 5px;
+}
+
+.timeline-card p {
+    color: #4a5568;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Icons inside cards */
+.card .icon {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
