@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>FoodCloud Pantry Network - Sign Up</title>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="css/styles.css">
+		<link rel="stylesheet" href="css/signup.css">
+	</head>
+
+	<body>
+		<header>
+			<div class="container nav">
+				<div class="site-brand">
+					<img src="images/foodcloud-logo-white.svg" alt="FoodCloud" class="foodcloud-logo">
+					<div class="brand-divider"></div>
+					<div class="sub-brand">
+						FoodCloud Pantry Network
+					</div>
+				</div>
+
+				<div class="nav-right">
+					<nav class="nav-links">						
+						<a href="index.html">Home</a>
+						<a href="community.html">Community Network</a>
+						<a href="maturity.html">Maturity Framework</a>
+						<a href="setting-up-your-pantry.html">Setting Up Your Pantry</a>
+					</nav>
+					<a href="signin.html" class="signin-link">Sign In</a>
+					<a href="signup.html" class="join-btn">Join Network</a>
+
+				</div>
+			</div>
+		</header>
+
+
+
+		<!-- Hero Section style -->
+		<section class="hero">
+			<div class="container hero-content">
+				<h1>Join the Campus Pantry Network</h1>
+				<p>
+					Connect with students, university staff, researchers and
+					FoodCloud partners working together to strengthen food
+					support initiatives across higher education.
+				</p>
+			</div>
+		</section>
+
+
+
+		<!-- Signup Form Section -->
+		<section class="signup-section">
+			<div class="container">
+				<div class="signup-grid">
+
+					<!-- MAIN FORM -->
+					<div class="signup-form-card card">
+						
+
+
+						<h2>Create Your Account</h2>
+
+						<form id="signupForm" action="account-created.html" method="get">
+
+							<h3 class="form-section-heading">About You</h3>
+
+							<div class="form-row"><!-- First Name, Last Name -->
+
+								<div class="form-group">
+									<label for="firstname">
+										First Name <span class="required">*</span>
+									</label>
+
+									<input
+										id="firstname"
+										name="firstname"
+										type="text"
+										class="form-input"
+										placeholder="Enter first name"
+										required>
+								</div>
+
+								<div class="form-group">
+									<label for="lastname">
+										Last Name <span class="required">*</span>
+									</label>
+
+									<input
+										id="lastname"
+										name="lastname"
+										type="text"
+										class="form-input"
+										placeholder="Enter last name"
+										required>
+								</div>
+
+							</div>
+
+							<div class="form-group"><!-- Email -->
+								<label for="email">
+									Email Address <span class="required">*</span>
+								</label>
+
+								<input
+									id="email"
+									name="email"
+									type="email"
+									class="form-input"
+									placeholder="your.email@institution.ie"
+									required>
+							</div>
+
+							<div class="form-group"> <!-- Confirm Email -->
+								<label for="confirmEmail">
+									Confirm Email Address <span class="required">*</span>
+								</label>
+
+								<input
+									id="confirmEmail"
+									name="confirmEmail"
+									type="email"
+									class="form-input"
+									placeholder="Confirm your email"
+									required>
+							</div>
+
+							<h3 class="form-section-heading">Your Organisation</h3>
+
+							<div class="form-group">
+
+								<label for="institution">
+									Institution <span class="required">*</span>
+								</label>
+
+								<select
+									id="institution"
+									name="institution"
+									class="form-select"
+									required>
+
+									<option value="" selected disabled>Select Institution</option>
+
+									<option>Trinity College Dublin</option>
+									<option>University College Dublin (UCD)</option>
+									<option>Dublin City University (DCU)</option>
+									<option>TU Dublin</option>
+									<option>University of Galway</option>
+									<option>University of Limerick</option>
+									<option>University College Cork (UCC)</option>
+									<option>Maynooth University</option>
+
+								</select>
+
+							</div>
+
+							<div class="form-group">
+
+								<label for="role">
+									Role <span class="required">*</span>
+								</label>
+
+								<select
+									id="role"
+									name="role"
+									class="form-select"
+									required>
+
+									<option value="" selected disabled>Select Role</option>
+
+
+									<option>Student</option>
+									<option>University Staff</option>
+									<option>Researcher</option>
+									<option>FoodCloud Partner</option>
+									<option>Volunteer</option>
+
+								</select>
+
+							</div>
+
+							<h3 class="form-section-heading">Areas of Interest</h3>
+
+							<div class="checkbox-group">
+								<label><input type="checkbox"> Pantry Operations</label>
+							</div>
+
+							<div class="checkbox-group">
+								<label><input type="checkbox"> Student Engagement</label>
+							</div>
+
+							<div class="checkbox-group">
+								<label><input type="checkbox"> Funding & Sustainability</label>
+							</div>
+
+							<div class="checkbox-group">
+								<label><input type="checkbox"> Volunteer Management</label>
+							</div>
+
+							<div class="checkbox-group">
+								<label><input type="checkbox"> Communications & Awareness</label>
+							</div>
+
+							<h3 class="form-section-heading">Tell Us About Yourself</h3>
+
+							<div class="form-group">
+
+								<textarea
+									class="form-textarea"
+									placeholder="Briefly describe your involvement in food support initiatives..."></textarea>
+
+							</div>
+
+							<h3 class="form-section-heading">Account Details</h3>
+
+							<div class="form-row">
+
+								<div class="form-group">
+
+									<label for="password">
+										Create Password <span class="required">*</span>
+									</label>
+
+									<input
+										id="password"
+										name="password"
+										type="password"
+										class="form-input"
+										placeholder="Minimum 8 characters"
+										minlength="8"
+										required>
+
+								</div>
+
+								<div class="form-group">
+
+									<label for="confirmPassword">
+										Confirm Password <span class="required">*</span>
+									</label>
+
+									<input
+										id="confirmPassword"
+										name="confirmPassword"
+										type="password"
+										class="form-input"
+										placeholder="Re-enter password"
+										minlength="8"
+										required>
+
+								</div>
+
+							</div>
+
+							<div class="checkbox-group">
+
+								<label>
+									<input
+										type="checkbox"
+										id="terms"
+										required>
+
+									I agree to the Community Guidelines and Privacy Policy
+									<span class="required">*</span>
+								</label>
+
+							</div>
+
+							<div class="checkbox-group">
+
+								<label>
+									<input type="checkbox">
+									I would like to receive network communications
+								</label>
+
+							</div>
+
+							<button type="submit" value="Create Account" class="primary-btn submit-btn">
+								Create Account
+							</button>
+
+							
+						
+
+						</form>
+
+
+
+
+
+
+					</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+					<!-- SIDEBAR -->
+					<div class="signup-sidebar">
+						<div class="sidebar-card card">
+							<h3>Why Join?</h3>
+							<ul class="sidebar-list">
+								<li>✅ Connect with peers nationwide</li>
+								<li>✅ Access exclusive resources</li>
+								<li>✅ Attend webinars and workshops</li>
+								<li>✅ Share best practice</li>
+								<li>✅ Use the Maturity Framework</li>
+								<li>✅ Download pantry toolkits</li>
+							</ul>
+						</div>
+
+						<div class="sidebar-card card">
+							<h3>Network Snapshot</h3>
+							<div class="signup-stat">
+								<div class="signup-stat-number">25+</div>
+								Institutions
+							</div>
+							<div class="signup-stat">
+								<div class="signup-stat-number">100+</div>
+								Members
+							</div>
+							<div class="signup-stat">
+								<div class="signup-stat-number">50+</div>
+								Resources
+							</div>
+						</div>
+
+						<div class="sidebar-card card">
+							<h3>Need Help?</h3>
+							<p style="color: #4a5568; margin-top: 5px;">membership@campuspantry.ie</p>
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</section>
+
+		<footer>
+			<div class="container">
+				<div class="footer-grid">
+					<div>
+						<h3>About</h3>
+						<ul>
+							<li>Our Mission</li>
+							<li>Partners</li>
+							<li>Impact</li>
+						</ul>
+					</div>
+
+					<div>
+						<h3>Resources</h3>
+						<ul>
+							<li>Framework</li>
+							<li>Templates</li>
+							<li>Guides</li>
+						</ul>
+					</div>
+
+					<div>
+						<h3>Community</h3>
+						<ul>
+							<li>Forums</li>
+							<li>Events</li>
+							<li>Members</li>
+						</ul>
+					</div>
+
+					<div>
+						<h3>Contact</h3>
+						<ul>
+							<li>hello@campuspantry.ie</li>
+							<li>Dublin, Ireland</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="copyright">
+					© Campus Pantry Network
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>
